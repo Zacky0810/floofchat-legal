@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FloofChat Premium Terms.">
+  <meta name="theme-color" content="#10111d">
+  <title>Premium Terms · FloofChat Legal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>FloofChat <span class="gradient-text">Legal</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="guidelines.html">Guidelines</a>
+<a href="moderation.html">Moderation</a>
+<a href="reporting.html">Reporting</a>
+<a href="premium.html" aria-current="page">Premium</a></nav>
+  </div>
+</header>
+<main>
+<section class="container document"><div class="document-head"><span class="eyebrow">Paid features</span><h1>Premium Terms</h1><p>Important information about FloofChat Premium subscriptions.</p><p class="meta">Last updated: 2 December 2026 · Draft for review</p></div><div class="content">
+<div class="notice"><strong>Before enabling purchases:</strong> Confirm the legal seller, Stripe account ownership, age and contractual requirements, prices, cancellation flow, refunds and consumer-law wording with a responsible adult and qualified adviser.</div>
+<h2>1. Subscription details</h2><p>FloofChat may offer paid Premium features through a recurring subscription. The exact features, price, billing period and any trial or promotional terms must be shown clearly before checkout.</p>
+<h2>2. Payments</h2><p>Payments are processed by Stripe. The checkout should explain what information is collected by the payment provider and link to the provider's privacy information.</p>
+<h2>3. Recurring billing</h2><p>If a subscription renews automatically, the renewal interval, amount and renewal terms must be made clear before purchase.</p>
+<h2>4. Cancellation</h2><p>Explain the exact cancellation method and when cancellation takes effect. Do not state that cancellation is complete until the payment provider or subscription system confirms it.</p>
+<h2>5. Refunds and consumer rights</h2><p>Set out the applicable refund process without attempting to remove statutory consumer rights. Digital content and ongoing digital services can have different rules; obtain advice on the exact checkout flow.</p>
+<h2>6. Changes to Premium</h2><p>Material changes to price or included features should be communicated in advance where required by law and the subscription terms.</p>
+</div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year">2026</span> FloofChat. Legal information and policies.</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html">Legal Centre</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

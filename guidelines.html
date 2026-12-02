@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FloofChat Community Guidelines.">
+  <meta name="theme-color" content="#10111d">
+  <title>Community Guidelines · FloofChat Legal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>FloofChat <span class="gradient-text">Legal</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="guidelines.html" aria-current="page">Guidelines</a>
+<a href="moderation.html">Moderation</a>
+<a href="reporting.html">Reporting</a>
+<a href="premium.html">Premium</a></nav>
+  </div>
+</header>
+<main>
+<section class="container document"><div class="document-head"><span class="eyebrow">A better community</span><h1>Community Guidelines</h1><p>Help make FloofChat a welcoming, useful and safer place to communicate.</p><p class="meta">Last updated: 2 December 2026 · Draft for review</p></div><div class="content">
+<h2>1. Treat people respectfully</h2><p>Do not harass, bully, threaten, intimidate or target other people.</p>
+<h2>2. No hate or discriminatory abuse</h2><p>Do not attack or demean people based on protected or personal characteristics.</p>
+<h2>3. No scams or impersonation</h2><p>Do not deceive people, impersonate another person or organisation, or use FloofChat to facilitate fraud.</p>
+<h2>4. Keep communities appropriate</h2><p>Follow the rules of each community and use channels for their intended purpose. Do not post content that is prohibited by the service or applicable law.</p>
+<h2>5. No spam or malicious activity</h2><p>Do not flood conversations, distribute harmful links or files, interfere with service operation or attempt unauthorised access.</p>
+<h2>6. Respect privacy</h2><p>Do not publish another person's private information without permission or use FloofChat to invade someone's privacy.</p>
+<h2>7. Follow moderator instructions</h2><p>Do not evade restrictions, retaliate against people who report concerns or interfere with moderation.</p>
+<h2>8. Report concerns</h2><p>If you see behaviour that may break these guidelines, use the reporting tools or contact the support team.</p>
+</div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year">2026</span> FloofChat. Legal information and policies.</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html">Legal Centre</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FloofChat Moderation Policy.">
+  <meta name="theme-color" content="#10111d">
+  <title>Moderation Policy · FloofChat Legal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>FloofChat <span class="gradient-text">Legal</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="guidelines.html">Guidelines</a>
+<a href="moderation.html" aria-current="page">Moderation</a>
+<a href="reporting.html">Reporting</a>
+<a href="premium.html">Premium</a></nav>
+  </div>
+</header>
+<main>
+<section class="container document"><div class="document-head"><span class="eyebrow">Safety and enforcement</span><h1>Moderation Policy</h1><p>How FloofChat aims to review reports and enforce its community standards.</p><p class="meta">Last updated: 2 December 2026 · Draft for review</p></div><div class="content">
+<h2>1. Our approach</h2><p>Moderation is intended to help maintain a safe and functional service. Reports should be assessed fairly, consistently and with regard to context.</p>
+<h2>2. What may be reviewed</h2><p>Moderators may review reported messages, relevant account or community information, evidence submitted with a report and other information reasonably necessary to assess the concern.</p>
+<h2>3. Possible actions</h2><ul><li>Taking no action where a breach is not established.</li><li>Issuing guidance or a warning.</li><li>Removing content or restricting a feature.</li><li>Applying a temporary restriction or suspension.</li><li>Terminating access for serious or repeated breaches.</li></ul>
+<h2>4. Serious concerns</h2><p>Credible threats, exploitation, suspected illegal activity or urgent safety concerns may require escalation and action under applicable law and internal procedures.</p>
+<h2>5. Appeals</h2><p>Where an appeal route is available, users should provide the relevant account details, decision information and reasons they believe the decision should be reviewed. Appeals should be considered by an appropriately authorised person where practicable.</p>
+<h2>6. Records</h2><p>Moderation records should be limited to what is necessary, access-controlled and retained according to a documented retention schedule.</p>
+</div></section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year">2026</span> FloofChat. Legal information and policies.</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html">Legal Centre</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

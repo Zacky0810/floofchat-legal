@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official FloofChat legal documentation.">
+  <meta name="theme-color" content="#10111d">
+  <title>Home · FloofChat Legal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>FloofChat <span class="gradient-text">Legal</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="guidelines.html">Guidelines</a>
+<a href="moderation.html">Moderation</a>
+<a href="reporting.html">Reporting</a>
+<a href="premium.html">Premium</a></nav>
+  </div>
+</header>
+<main>
+<section class="container hero">
+  <span class="eyebrow">Official documentation</span>
+  <h1>Welcome to the<br><span class="gradient-text">FloofChat Legal Centre.</span></h1>
+  <p class="lead">Clear information about the rules, policies and privacy practices that apply when you use FloofChat.</p>
+  <p><span class="pill">FloofChat · Legal documentation</span></p>
+</section>
+<section class="container">
+  <div class="cards">
+    <a class="card" href="privacy.html"><div class="card-icon">🛡️</div><h2>Privacy Policy</h2><p>Learn what information may be collected, how it is used, and the choices and rights available to you.</p></a>
+    <a class="card" href="terms.html"><div class="card-icon">📄</div><h2>Terms of Service</h2><p>The terms that govern access to and use of FloofChat.</p></a>
+    <a class="card" href="guidelines.html"><div class="card-icon">💬</div><h2>Community Guidelines</h2><p>Understand the standards expected of everyone in the community.</p></a>
+    <a class="card" href="moderation.html"><div class="card-icon">🧭</div><h2>Moderation Policy</h2><p>How reports, moderation decisions and appeals are handled.</p></a>
+    <a class="card" href="reporting.html"><div class="card-icon">🚩</div><h2>Reporting & Appeals</h2><p>How to raise a concern or ask for a moderation decision to be reviewed.</p></a>
+    <a class="card" href="premium.html"><div class="card-icon">✨</div><h2>Premium Terms</h2><p>Information about paid subscriptions, recurring billing and cancellation.</p></a>
+  </div>
+  <div class="notice"><strong>Before publication:</strong> These pages are a website framework and draft policy content, not legal advice. Confirm all details against FloofChat's actual operation and obtain appropriate UK legal review before relying on or publishing them.</div>
+</section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>© <span id="year">2026</span> FloofChat. Legal information and policies.</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html">Legal Centre</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
